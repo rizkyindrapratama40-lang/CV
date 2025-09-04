@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Rizky Indra Pratama</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.1em;
+      opacity: 0.85;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #16213e;
+      border-left: 5px solid #e94560;
+      padding-left: 10px;
+      font-size: 1.5em;
+      margin-bottom: 15px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin-bottom: 10px;
+      padding: 8px 12px;
+      background: #f3f3f3;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #16213e;
+      color: white;
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #e94560;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rizky Indra Pratama</h1>
+    <p>Mechanical Engineering Graduate | HSE Certified | Control Room Operator</p>
+    <p><a href="https://www.linkedin.com/in/rizky-indra-pratama1/" style="color:#e94560;">LinkedIn</a></p>
+<style>
+  .profile {
+    display: block;
+    margin: 20px auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #333;
+  }
+</style>
+
+<img src="foto.jpg" alt="Foto Saya" class="profile">
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>Profil</h2>
+      <div class="card">
+        <p>Mechanical Engineering graduate dengan pengalaman lebih dari 2 tahun sebagai Control Room Operator di bidang produksi. 
+        Terampil dalam monitoring mesin, quality process, troubleshooting, dan perawatan peralatan. 
+        Bersertifikat Ahli K3 Umum (General K3 Expert) dengan pemahaman kuat dalam implementasi SMK3. 
+        Memiliki kemampuan problem-solving, teamwork, dan leadership yang baik.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Pendidikan</h2>
+      <div class="card">
+        <p><b>Gunadarma University – Depok</b><br>
+        S1 Teknik Mesin (2016 – 2021) | GPA: 3.19<br>
+        Tugas Akhir: “Evaluation of Centrifugal Pump Vane Diameter 59.3 MM Curved Shape Using Experimental Test and SolidWorks Simulation”</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Pengalaman Kerja</h2>
+      <div class="card">
+        <p><b>PT. New Hope Indonesia – Cirebon</b><br>
+        Control Room Operator | Sep 2022 – Jan 2025</p>
+        <ul>
+          <li>Operated & monitored production machinery</li>
+          <li>Controlled mixing processes for feed production</li>
+          <li>Troubleshooting & basic maintenance</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p><b>PT. Pertamina RU VI Balongan – Indramayu</b><br>
+        Internship – Pump Workshop | Aug 2018 – Sep 2018</p>
+        <ul>
+          <li>Studied centrifugal pump principles</li>
+          <li>Performed breakdown analysis & repairs</li>
+          <li>Prepared internship reports</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Organisasi</h2>
+      <div class="card">
+        <ul>
+          <li>Staff Olahraga – Himpunan Mahasiswa Teknik Mesin (2018–2019)</li>
+          <li>Ketua Pelaksana – Solver Cup 2019</li>
+          <li>Kepala LO Division – Gunablarma Fest 2019</li>
+          <li>Kepala Supply Division – Mesin Mengabdi 2019</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sertifikasi & Pelatihan</h2>
+      <div class="card">
+        <ul>
+          <li>General K3 Expert – Kemenaker RI (2025)</li>
+          <li>Plate Welder SMAW 3G UP/PF – UPT Latihan Tenaga Kerja Kota Cirebon (2022)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Keahlian</h2>
+      <div class="card">
+        <ul>
+          <li>Mechanical Design: SolidWorks, AutoCAD (basic)</li>
+          <li>Industrial Equipment Maintenance & Troubleshooting</li>
+          <li>HSE & SMK3 Application</li>
+          <li>Risk Assessment & Hazard Identification</li>
+          <li>Production Operation & Process Monitoring</li>
+          <li>Problem Solving & Analytical Thinking</li>
+          <li>Team Collaboration & Leadership</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>📍 Bekasi, Jawa Barat | 📞 +62 812 9306 6298 | ✉️ rizkyindrapratama40@gmail.com</p>
+  </footer>
+
+</body>
+</html>
